@@ -258,3 +258,10 @@
 
 
 // even number from 1 to 1000
+
+
+
+
+if(10 == 10) {
+  console.log(true)
+}
